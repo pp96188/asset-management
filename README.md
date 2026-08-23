@@ -6,22 +6,22 @@
 
 | 模块 | 功能 |
 |------|------|
-| **资产管理** | 资产 CRUD、SN 码、MAC 地址、设备配置 |
-| **资产流转** | 领用、归还、转移、报废全流程 |
-| **设备采集** | 电脑脚本自动采集、手机扫码录入 |
-| **分类管理** | 两级分类（电脑/手机/网络设备/打印设备） |
-| **用户管理** | 用户 CRUD、角色权限（admin/user） |
-| **部门管理** | 部门 CRUD |
-| **数据统计** | 资产概览、状态分布、部门统计 |
+| 资产管理 | 资产 CRUD、SN 码、MAC 地址、设备配置 |
+| 资产流转 | 领用、归还、转移、报废全流程 |
+| 设备采集 | 电脑脚本自动采集、手机扫码录入 |
+| 分类管理 | 两级分类（电脑/手机/网络设备/打印设备） |
+| 用户管理 | 用户 CRUD、角色权限（admin/user） |
+| 部门管理 | 部门 CRUD |
+| 数据统计 | 资产概览、状态分布、部门统计 |
 
 ## 技术栈
 
 | 层级 | 技术 |
 |------|------|
-| **前端** | React 18 + TypeScript + Ant Design + Vite |
-| **后端** | Python 3.14 + FastAPI + SQLAlchemy + PyJWT |
-| **数据库** | MySQL 8.0 |
-| **认证** | JWT (PyJWT + bcrypt) |
+| 前端 | React 18 + TypeScript + Ant Design + Vite |
+| 后端 | Python 3.14 + FastAPI + SQLAlchemy + PyJWT |
+| 数据库 | MySQL 8.0 |
+| 认证 | JWT (PyJWT + bcrypt) |
 
 ## 快速开始
 
@@ -29,7 +29,7 @@
 
 ```bash
 # 1. 克隆项目
-git clone https://github.com/your-username/asset-management.git
+git clone https://github.com/pp96188/asset-management.git
 cd asset-management
 
 # 2. 配置环境变量
@@ -97,8 +97,8 @@ npm run dev
 
 ### 默认账号
 
-- 用户名：`admin`
-- 密码：`admin123`
+- 用户名：admin
+- 密码：admin123
 
 ## 项目结构
 

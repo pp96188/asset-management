@@ -1,0 +1,287 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100vh;
+}
+
+/* ========== 登录页 ========== */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #0a0e27;
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(16, 85, 235, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(138, 43, 226, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, rgba(0, 210, 255, 0.1) 0%, transparent 50%);
+  position: relative;
+  overflow: hidden;
+}
+
+.login-container::before {
+  content: '';
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0, 150, 255, 0.08), transparent 70%);
+  top: -200px;
+  right: -200px;
+  animation: float 8s ease-in-out infinite;
+}
+
+.login-container::after {
+  content: '';
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(138, 43, 226, 0.08), transparent 70%);
+  bottom: -100px;
+  left: -100px;
+  animation: float 10s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-30px); }
+}
+
+.login-card {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 1;
+}
+
+.login-card .ant-card-body {
+  padding: 0;
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.login-title h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.login-title p {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 14px;
+}
+
+.login-card .ant-input-affix-wrapper {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 10px !important;
+  color: #fff !important;
+  height: 46px;
+  box-shadow: none !important;
+}
+
+.login-card .ant-input {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #fff !important;
+}
+
+.login-card .ant-input-affix-wrapper:hover,
+.login-card .ant-input-affix-wrapper-focused,
+.login-card .ant-input-affix-wrapper-focused-with {
+  border-color: #0096ff !important;
+  box-shadow: none !important;
+}
+
+.login-card .ant-input-prefix {
+  color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.login-card .ant-btn-primary {
+  background: linear-gradient(135deg, #0066ff, #00d4ff) !important;
+  border: none !important;
+  border-radius: 10px !important;
+  height: 46px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  letter-spacing: 4px;
+  box-shadow: 0 4px 20px rgba(0, 102, 255, 0.4);
+  transition: all 0.3s;
+}
+
+.login-card .ant-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 25px rgba(0, 102, 255, 0.5) !important;
+}
+
+/* ========== 布局 ========== */
+.layout-container {
+  height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 0 28px;
+  box-shadow: 0 1px 12px rgba(0, 0, 0, 0.06);
+  z-index: 10;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-logo h2 {
+  margin: 0;
+  background: linear-gradient(135deg, #0066ff, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.content-layout {
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+.sidebar {
+  background: #0a0e27 !important;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+}
+
+.sidebar .ant-menu-dark {
+  background: transparent;
+}
+
+.sidebar .ant-menu-dark .ant-menu-item-selected {
+  background: linear-gradient(90deg, rgba(0, 102, 255, 0.3), rgba(0, 212, 255, 0.1)) !important;
+  border-right: 3px solid #00d4ff;
+}
+
+.sidebar .ant-menu-dark .ant-menu-item:hover {
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.main-content {
+  flex: 1;
+  padding: 24px;
+  background: #f0f2f5;
+  overflow-y: auto;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+/* ========== 统计卡片 ========== */
+.stat-card {
+  border-radius: 16px !important;
+  border: none !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04) !important;
+  transition: all 0.3s;
+  overflow: hidden;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ========== 通用卡片 ========== */
+.ant-card {
+  border-radius: 16px !important;
+  border: none !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* ========== 表格 ========== */
+.ant-table-wrapper .ant-table {
+  border-radius: 12px;
+}
+
+.ant-table-thead > tr > th {
+  background: #fafbfc !important;
+  font-weight: 600 !important;
+  color: #1a1a2e !important;
+}
+
+/* ========== 按钮 ========== */
+.ant-btn-primary {
+  background: linear-gradient(135deg, #0066ff, #00a8ff) !important;
+  border: none !important;
+  box-shadow: 0 2px 8px rgba(0, 102, 255, 0.3);
+  transition: all 0.3s;
+}
+
+.ant-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(0, 102, 255, 0.4) !important;
+}
+
+/* ========== 标签 ========== */
+.ant-tag {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* ========== 输入框 ========== */
+.ant-input:focus,
+.ant-input-focused,
+.ant-input-affix-wrapper-focused {
+  box-shadow: 0 0 0 2px rgba(0, 102, 255, 0.1) !important;
+}
+
+/* ========== 消息提示 ========== */
+.ant-message-notice {
+  border-radius: 10px !important;
+}
+
+/* ========== 抽屉 ========== */
+.ant-drawer-content {
+  border-radius: 20px 0 0 20px !important;
+  overflow: hidden;
+}
